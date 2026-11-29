@@ -1,3 +1,0 @@
-Deleted 1 courses, 2 documents
-6b0ba6fcf458392f838e6913   ccourseIdddddd
-https://admin-develop.habitnu.com/api/coaches/v1/admin/courses/6b0ba6fcf458392f838e6913/chapters/6b0ba6fc14e83e40c0a0c0dd/add_documents
