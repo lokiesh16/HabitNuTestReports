@@ -1,0 +1,2 @@
+Login response status: 200
+Login response: {"success":true,"token":"eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiJlMWJkNGViYS03MjQ4LTRiYWMtOWI1Ni03OWNhMGYyNWFjMTYiLCJzdWIiOiJ1X21jN3F6d1RZNGh3YUVPZ2ZaMzYtRnZvOHdJbHBWZWJEIiwiYXVkIjoiY29hY2hlcyIsImlhdCI6MTc5NjQ0ODMwMywiZXhwIjoxNzk2NTM0NzAzLCJpc3MiOiJoYWJpdG51LWRldmVsb3AiLCJzaWQiOiJPWFFrdHhqR3FlMTY3U0JTbm8wLWxGeVJ0aVBfTGV4ZkhZenItemhZcnlNIn0.miIG_ZgHhNakYFBCwLIl6yNUSetZH-y_HuQhQUdR38g","user_id":"68be7f3de6f19600013947bb","user_name":"Abdul","email":"abdul+admin@habitnu.com","current_role":"admin"}
