@@ -1,4 +1,0 @@
-Number of BREAKFAST meals: 1
-Rounded total calories for BREAKFAST meals: 221
-Expected total calories: 222
-Deleted MyMeal ID: 6b137a9a95860ec80dfa1603 | Status Code: 200

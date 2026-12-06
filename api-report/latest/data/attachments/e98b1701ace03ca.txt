@@ -1,0 +1,2 @@
+Response status code: 200
+Response of logged Custom Recipe: {'favorite': False}
