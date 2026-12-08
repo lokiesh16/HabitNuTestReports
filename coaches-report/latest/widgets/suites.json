@@ -1,1 +1,1 @@
-{"total":1,"items":[{"uid":"c1fe81de1599d823a7c5856718db10b7","name":"tests.APITests.CoachesPortal.Learn","statistic":{"failed":0,"broken":0,"skipped":0,"passed":68,"unknown":0,"total":68}}]}
+{"total":1,"items":[{"uid":"e2ea55368d12fffbdc35c340eda3dd4b","name":"tests.APITests.CoachesPortal","statistic":{"failed":0,"broken":19,"skipped":0,"passed":14,"unknown":0,"total":33}}]}
