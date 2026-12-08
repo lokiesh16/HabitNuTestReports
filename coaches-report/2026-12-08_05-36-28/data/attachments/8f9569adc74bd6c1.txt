@@ -1,0 +1,4 @@
+Modified payload for week 2 chapter:
+{'documents': [{'id': '6b1796eac5a2f5d88008e4bd', 'day': 1, 'force_open_content': False}, {'id': '657fe58c76061e000112d07e', 'day': 1, 'force_open_content': False}]}
+Adding content to week 2 chapter
+/api/coaches/v1/admin/courses/6b1796e9544780020409b3ae/chapters/6b179701c5a2f5d88008e4c4/add_documents
