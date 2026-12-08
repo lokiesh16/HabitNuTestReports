@@ -1,2 +1,0 @@
-{'_id': '6b181b6ce040e77168ec7686', 'measures': {'sync_type': 'Coach', 'steps': 999}, 'owner': '6714ffc5f38f9c0001f229e1', 'date': '2026-12-08T14:59:56Z', 'date_at': datetime.datetime(2026, 12, 8, 14, 59, 56, 58000), 'local_time_zone_offset': -21600, 'local_datetime': datetime.datetime(2026, 12, 8, 8, 59, 56, 58000), 'external_id': None, 'updated_by_id': '65d6f80828c3620001053dea', 'flag': None, 'updated_at': datetime.datetime(2026, 12, 8, 14, 59, 56, 248000), 'created_at': datetime.datetime(2026, 12, 8, 14, 59, 56, 248000)} oooooooo
-Deleted records: 1
