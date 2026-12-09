@@ -1,0 +1,2 @@
+{'_id': ObjectId('6b193bb0d10ed1d09f1ff104'), 'subject': 'title Test', 'description': 'Gg', 'cohort_id': ObjectId('6628a1007a7765000169da70'), 'user_id': '6858fa64cf7df200018ff5f2', 'updated_at': datetime.datetime(2026, 12, 9, 11, 29, 52, 259000), 'created_at': datetime.datetime(2026, 12, 9, 11, 29, 52, 259000)}
+Deleted documents count: 1
