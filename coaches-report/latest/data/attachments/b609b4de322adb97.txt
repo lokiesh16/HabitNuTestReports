@@ -1,0 +1,7 @@
+Session definition cleanup complete
+auth_token: LOKAESH eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiI3ZDg1MmQ0OS1mY2RjLTQ0MWItOWFjYS01MDVmYjk2YWY3ZWUiLCJzdWIiOiJ1X3FwbHppMkxKUmVQYzlGYmFZbG5WOEZBWnd1OExoOUNsIiwiYXVkIjoiYXBwIiwiaWF0IjoxNzk2NzkyOTM0LCJleHAiOjE3OTY4NzkzMzQsImlzcyI6ImhhYml0bnUtZGV2ZWxvcCIsInNpZCI6Ik5nbmw0OE5SNVBianRJM1ZpMlkwMHdkMWFlMmU4YnZSZzRsZXU2Nk1Cbm8ifQ.jxAwJ3Q5PT9PMY93U8pUoNLJdswuyqDH6B5Fz2-e424
+Found document with _id: 69735795fdbb68f9ceae8649
+Updated 1 document(s)
+{'_id': ObjectId('5a998d2ef979d5000a000009'), 'duration': 2, 'interaction_type': 2, 'coach_id': 'N7aDcbt382GzdSeNy', 'interaction_on': datetime.datetime(2018, 2, 26, 17, 43), 'owner': 'wmwwQnxczPLnNErnx'} oooooooo
+Deleted 0 document(s) for the user.
+cdcUserId:65f29ebf7437d600017637e0
