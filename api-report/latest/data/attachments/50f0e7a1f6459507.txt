@@ -1,9 +1,0 @@
-Response data: {'error': 'Subscription required to access this resource.'}
-auth_token: LOKAESH eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiI3OTk4ZmY4Ni1iZWYzLTQ4NDctYmZkZS04ZmU3ZDI3NmQ5NzEiLCJzdWIiOiJ1X1FvZWcwbjRUZDVMeFlSUkRPeHVVemFNcmJXNnlhb25OIiwiYXVkIjoiYXBwIiwiaWF0IjoxNzk2Nzg0MzE5LCJleHAiOjE3OTY4NzA3MTksImlzcyI6ImhhYml0bnUtZGV2ZWxvcCIsInNpZCI6IjNOalZNVEhuVzRjM1gxbmFjUlJDRkRZbXdhV0gyem1reFZ6S3pfRkJKQ0EifQ.AxI-GkI-KYD1b18ZEU1tVLZ1lrBlEfQez-eH7UninkE
-Alaska: 2026-12-08 17:45:19
-Pacific: 2026-12-08 18:45:19
-Mountain: 2026-12-08 19:45:19
-Central: 2026-12-08 20:45:20
-Eastern: 2026-12-08 21:45:20
-Hawaiian: 2026-12-08 16:45:20
-Response content: {"success":true,"transaction_id":"6b18c0c04795680d40ce7466","transaction_status":"pending","user_uuid":"d1203a8d-b6ef-4f3e-bab7-1d0ed4cbc5f0","checkout_url":"https://checkout.stripe.com/g/pay/cs_test_a0ibxUZZyGzgw92EhsD7TXHEXfcuObTV1aPEJJDxj39Gbs2XxqzIZ8q2Ex#fidnandhYHdWcXxpYCc%2FJ2FgY2RwaXEnKSd2cGd2ZndsdXFsamtQa2x0cGBrYHZ2QGtkZ2lgYSc%2FcXdwYCknYnMnPzYpJ2R1bE5gfCc%2FJ3VuWnFgdnFaMDRUbVJzQVRzajVsd2xqaWJUbUdtf1RBS2E0cEdxMFVQTE5pYDJGdHFHcTJHR1ByQT03M3dNVlZkc0I9cVRrXFByTmRAYVdiR0BWQFJkSU5ITkljckA0YTM1NWh9bkpXYXY9JyknY3dqaFZgd3Ngdyc%2FcXdwYCknZ2RmbmJ3anBrYUZqaWp3Jz8nJmNjY2NjYycpJ2lkfGpwcVF8dWAnPyd2bGtiaWBabHFgaCd4JSUl"}

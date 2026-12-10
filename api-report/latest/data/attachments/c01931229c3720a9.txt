@@ -1,2 +1,0 @@
-auth_token: LOKAESH eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiJkOTliYjVkMS1iOGE3LTRiODAtYTNiMi00MTdiMDgwNzRjNTEiLCJzdWIiOiJ1X3FwbHppMkxKUmVQYzlGYmFZbG5WOEZBWnd1OExoOUNsIiwiYXVkIjoiYXBwIiwiaWF0IjoxNzk2Nzg0MjY0LCJleHAiOjE3OTY4NzA2NjQsImlzcyI6ImhhYml0bnUtZGV2ZWxvcCIsInNpZCI6Ikt4bWxRTzVTVEhWSnBmaHRNdV9SaEFYNno2dGtVVVY2TVdrYThpWGpTS28ifQ.nZ6Ah07hTFXyHCIsQmGoefpWOrhnfNqVA3Pepc49hPA
-Forms fetched successfully: [{'id': '67af02e08de6410001f82cf6', 'name': 'SDOH Survey', 'url': 'https://form.jotform.com/241343297888167', 'program_type': 'NDPP', 'tags': ['sdoh'], 'last_requested_date': None}]
