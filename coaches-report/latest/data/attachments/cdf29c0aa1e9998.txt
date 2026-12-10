@@ -1,4 +1,0 @@
-2026-12-07T00:00:00.000Z  formatted date for adding weight
-https://admin-develop.habitnu.com/api/v1/course_documents/6b18e39fc9313f11a67704cd/signed_url  content id
-6b18e3b1868c4379ca94d279 . 11111
-https://admin-develop.habitnu.com/api/coaches/v1/session_milestone/participant_session_data?session_id=6b18e3b1868c4379ca94d279&user_id=6628aedb2c6bf00001e7738bvmsdjnfhlrg

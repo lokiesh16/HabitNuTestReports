@@ -1,6 +1,0 @@
-call3: None
-call4: None
-call5: None
-call6: None
-{'_id': '6b18e264c9313f11a67703bc', 'measures': {'sync_type': 'Coach', 'blood_sugar': 11, 'reading_time': 'Fasting', 'notes': 'added via automation'}, 'owner': '6714ffc5f38f9c0001f229e1', 'date': '2026-12-09T05:08:52Z', 'date_at': datetime.datetime(2026, 12, 9, 5, 8, 52, 313000), 'local_time_zone_offset': -21600, 'local_datetime': datetime.datetime(2026, 12, 8, 23, 8, 52, 313000), 'external_id': None, 'updated_by_id': '65d6f80828c3620001053dea', 'flag': None, 'updated_at': datetime.datetime(2026, 12, 9, 5, 8, 52, 377000), 'created_at': datetime.datetime(2026, 12, 9, 5, 8, 52, 377000)} oooooooo
-Deleted records: 1
