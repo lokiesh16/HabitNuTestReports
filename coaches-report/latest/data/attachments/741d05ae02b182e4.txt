@@ -1,1 +1,0 @@
-https://admin-develop.habitnu.com/api/coaches/v1/admin/courses/6b1a33a7ca12b6c357154ee0/chapters/6b1a33a85f8d05b3e936bf6a/add_event
