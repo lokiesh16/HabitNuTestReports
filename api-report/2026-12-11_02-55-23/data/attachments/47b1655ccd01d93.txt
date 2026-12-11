@@ -1,0 +1,6 @@
+Response status code for logging MyMeal: 200
+Number of LUNCH meals: 3
+Rounded total calories for LUNCH meals: 946
+Deleted MyMeal ID: 6b1b64ccafb47f49c71f4161 | Status Code: 200
+Deleted MyMeal ID: 6b1b64ccafb47f49c71f4163 | Status Code: 200
+Deleted MyMeal ID: 6b1b64ccafb47f49c71f4165 | Status Code: 200

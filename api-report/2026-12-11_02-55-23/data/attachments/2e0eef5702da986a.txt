@@ -1,0 +1,18 @@
+__________Testing with timezone____: India
+auth_token: LOKAESH eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiJlN2UzMTU2Yy0xNDQyLTRhMTMtOWE2Ny02NWVmZWVlZGEwNGEiLCJzdWIiOiJ1XzZLVEdTM2lISkJPYmZaWW9SY3VrSGpORTFRcjQ2cnoxIiwiYXVkIjoiYXBwIiwiaWF0IjoxNzk2OTU3NDU1LCJleHAiOjE3OTcwNDM4NTUsImlzcyI6ImhhYml0bnUtZGV2ZWxvcCIsInNpZCI6Ik9iMzFTVmFRVGNvSklyS0RBMVZkemd0c0s4Y0hXd0xoOURlbndjXzNXS0kifQ.Ry5GkDFQ3C3UiitdCDvU8WswcSNnFlgDiIbDlS2JU78
+User timezone updated successfully.
+Exercise data before sync: []
+log_activity response: {
+  "success": false,
+  "errors": [{
+    "errorType": "expired_token",
+    "message": "Access token expired."
+  }]
+}
+No summary data found for today.
+Total steps:  0
+Exercise data after sync: []
+[WARNING] Autosync validation failed: Expected no exercise data after sync
+assert [] != []. Attempting manual sync...
+Manual sync triggered successfully.
+Exercise data after manual sync: []
