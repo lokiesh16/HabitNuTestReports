@@ -1,3 +1,0 @@
-{'_id': ObjectId('6b1a5003e94c3def394de279'), 'subject': 'tetet', 'description': 'test', 'cohort_id': ObjectId('6628a1007a7765000169da70'), 'user_id': '65152d326540640001d66a98', 'updated_at': datetime.datetime(2026, 12, 10, 7, 8, 51, 395000), 'created_at': datetime.datetime(2026, 12, 10, 7, 8, 51, 395000)}
-{'_id': ObjectId('6b1a5495b11041589347c31e'), 'subject': 'ere', 'description': 'rere', 'cohort_id': ObjectId('6628a1007a7765000169da70'), 'user_id': '6858fa64cf7df200018ff5f2', 'updated_at': datetime.datetime(2026, 12, 10, 7, 28, 21, 362000), 'created_at': datetime.datetime(2026, 12, 10, 7, 28, 21, 362000)}
-Deleted documents count: 2
