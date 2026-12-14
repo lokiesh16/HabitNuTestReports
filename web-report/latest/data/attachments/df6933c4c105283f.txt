@@ -1,0 +1,112 @@
++++++++++++++++++++++++++++++++++++ Timeout ++++++++++++++++++++++++++++++++++++
+~~~~~~~~~~~~~ Stack of pymongo_server_rtt_thread (128260306327232) ~~~~~~~~~~~~~
+  File "/usr/lib/python3.12/threading.py", line 1030, in _bootstrap
+    self._bootstrap_inner()
+  File "/usr/lib/python3.12/threading.py", line 1073, in _bootstrap_inner
+    self.run()
+  File "/usr/lib/python3.12/threading.py", line 1010, in run
+    self._target(*self._args, **self._kwargs)
+  File "/__w/prana_test_automation/prana_test_automation/.venv/lib/python3.12/site-packages/pymongo/periodic_executor.py", line 252, in _run
+    time.sleep(self._min_interval)
+~~~~~~~~~~~~~ Stack of pymongo_server_rtt_thread (128260390233792) ~~~~~~~~~~~~~
+  File "/usr/lib/python3.12/threading.py", line 1030, in _bootstrap
+    self._bootstrap_inner()
+  File "/usr/lib/python3.12/threading.py", line 1073, in _bootstrap_inner
+    self.run()
+  File "/usr/lib/python3.12/threading.py", line 1010, in run
+    self._target(*self._args, **self._kwargs)
+  File "/__w/prana_test_automation/prana_test_automation/.venv/lib/python3.12/site-packages/pymongo/periodic_executor.py", line 252, in _run
+    time.sleep(self._min_interval)
+~~~~~~~~~~~~~ Stack of pymongo_server_rtt_thread (128260407015104) ~~~~~~~~~~~~~
+  File "/usr/lib/python3.12/threading.py", line 1030, in _bootstrap
+    self._bootstrap_inner()
+  File "/usr/lib/python3.12/threading.py", line 1073, in _bootstrap_inner
+    self.run()
+  File "/usr/lib/python3.12/threading.py", line 1010, in run
+    self._target(*self._args, **self._kwargs)
+  File "/__w/prana_test_automation/prana_test_automation/.venv/lib/python3.12/site-packages/pymongo/periodic_executor.py", line 252, in _run
+    time.sleep(self._min_interval)
+~~~~~~~~~~~~~ Stack of pymongo_server_rtt_thread (128260423796416) ~~~~~~~~~~~~~
+  File "/usr/lib/python3.12/threading.py", line 1030, in _bootstrap
+    self._bootstrap_inner()
+  File "/usr/lib/python3.12/threading.py", line 1073, in _bootstrap_inner
+    self.run()
+  File "/usr/lib/python3.12/threading.py", line 1010, in run
+    self._target(*self._args, **self._kwargs)
+  File "/__w/prana_test_automation/prana_test_automation/.venv/lib/python3.12/site-packages/pymongo/periodic_executor.py", line 252, in _run
+    time.sleep(self._min_interval)
+~~~~~~~~~~~ Stack of pymongo_server_monitor_thread (128260440577728) ~~~~~~~~~~~
+  File "/usr/lib/python3.12/threading.py", line 1030, in _bootstrap
+    self._bootstrap_inner()
+  File "/usr/lib/python3.12/threading.py", line 1073, in _bootstrap_inner
+    self.run()
+  File "/usr/lib/python3.12/threading.py", line 1010, in run
+    self._target(*self._args, **self._kwargs)
+  File "/__w/prana_test_automation/prana_test_automation/.venv/lib/python3.12/site-packages/pymongo/periodic_executor.py", line 236, in _run
+    if not self._target():
+  File "/__w/prana_test_automation/prana_test_automation/.venv/lib/python3.12/site-packages/pymongo/synchronous/monitor.py", line 80, in target
+    monitor._run()  # type:ignore[attr-defined]
+  File "/__w/prana_test_automation/prana_test_automation/.venv/lib/python3.12/site-packages/pymongo/synchronous/monitor.py", line 214, in _run
+    self._server_description = self._check_server()
+  File "/__w/prana_test_automation/prana_test_automation/.venv/lib/python3.12/site-packages/pymongo/synchronous/monitor.py", line 260, in _check_server
+    return self._check_once()
+  File "/__w/prana_test_automation/prana_test_automation/.venv/lib/python3.12/site-packages/pymongo/synchronous/monitor.py", line 326, in _check_once
+    response, round_trip_time = self._check_with_socket(conn)
+  File "/__w/prana_test_automation/prana_test_automation/.venv/lib/python3.12/site-packages/pymongo/synchronous/monitor.py", line 360, in _check_with_socket
+    response = Hello(conn._next_reply(), awaitable=True)
+  File "/__w/prana_test_automation/prana_test_automation/.venv/lib/python3.12/site-packages/pymongo/synchronous/pool.py", line 347, in _next_reply
+    reply = self.receive_message(None)
+  File "/__w/prana_test_automation/prana_test_automation/.venv/lib/python3.12/site-packages/pymongo/synchronous/pool.py", line 467, in receive_message
+    return receive_message(self, request_id, self.max_message_size)
+  File "/__w/prana_test_automation/prana_test_automation/.venv/lib/python3.12/site-packages/pymongo/network_layer.py", line 759, in receive_message
+    length, _, response_to, op_code = _UNPACK_HEADER(receive_data(conn, 16, deadline))
+  File "/__w/prana_test_automation/prana_test_automation/.venv/lib/python3.12/site-packages/pymongo/network_layer.py", line 353, in receive_data
+    chunk_length = conn.conn.recv_into(mv[bytes_read:])
+  File "/__w/prana_test_automation/prana_test_automation/.venv/lib/python3.12/site-packages/pymongo/network_layer.py", line 469, in recv_into
+    return self.conn.recv_into(buffer)
+  File "/usr/lib/python3.12/ssl.py", line 1252, in recv_into
+    return self.read(nbytes, buffer)
+  File "/usr/lib/python3.12/ssl.py", line 1104, in read
+    return self._sslobj.read(len, buffer)
+~~~~~~~~~~~~ Stack of pymongo_kill_cursors_thread (128260742575808) ~~~~~~~~~~~~
+  File "/usr/lib/python3.12/threading.py", line 1030, in _bootstrap
+    self._bootstrap_inner()
+  File "/usr/lib/python3.12/threading.py", line 1073, in _bootstrap_inner
+    self.run()
+  File "/usr/lib/python3.12/threading.py", line 1010, in run
+    self._target(*self._args, **self._kwargs)
+  File "/__w/prana_test_automation/prana_test_automation/.venv/lib/python3.12/site-packages/pymongo/periodic_executor.py", line 252, in _run
+    time.sleep(self._min_interval)
+~~~~~~~~~~~ Stack of pymongo_server_monitor_thread (128261044557504) ~~~~~~~~~~~
+  File "/usr/lib/python3.12/threading.py", line 1030, in _bootstrap
+    self._bootstrap_inner()
+  File "/usr/lib/python3.12/threading.py", line 1073, in _bootstrap_inner
+    self.run()
+  File "/usr/lib/python3.12/threading.py", line 1010, in run
+    self._target(*self._args, **self._kwargs)
+  File "/__w/prana_test_automation/prana_test_automation/.venv/lib/python3.12/site-packages/pymongo/periodic_executor.py", line 236, in _run
+    if not self._target():
+  File "/__w/prana_test_automation/prana_test_automation/.venv/lib/python3.12/site-packages/pymongo/synchronous/monitor.py", line 80, in target
+    monitor._run()  # type:ignore[attr-defined]
+  File "/__w/prana_test_automation/prana_test_automation/.venv/lib/python3.12/site-packages/pymongo/synchronous/monitor.py", line 214, in _run
+    self._server_description = self._check_server()
+  File "/__w/prana_test_automation/prana_test_automation/.venv/lib/python3.12/site-packages/pymongo/synchronous/monitor.py", line 260, in _check_server
+    return self._check_once()
+  File "/__w/prana_test_automation/prana_test_automation/.venv/lib/python3.12/site-packages/pymongo/synchronous/monitor.py", line 326, in _check_once
+    response, round_trip_time = self._check_with_socket(conn)
+  File "/__w/prana_test_automation/prana_test_automation/.venv/lib/python3.12/site-packages/pymongo/synchronous/monitor.py", line 360, in _check_with_socket
+    response = Hello(conn._next_reply(), awaitable=True)
+  File "/__w/prana_test_automation/prana_test_automation/.venv/lib/python3.12/site-packages/pymongo/synchronous/pool.py", line 347, in _next_reply
+    reply = self.receive_message(None)
+  File "/__w/prana_test_automation/prana_test_automation/.venv/lib/python3.12/site-packages/pymongo/synchronous/pool.py", line 467, in receive_message
+    return receive_message(self, request_id, self.max_message_size)
+  File "/__w/prana_test_automation/prana_test_automation/.venv/lib/python3.12/site-packages/pymongo/network_layer.py", line 759, in receive_message
+    length, _, response_to, op_code = _UNPACK_HEADER(receive_data(conn, 16, deadline))
+  File "/__w/prana_test_automation/prana_test_automation/.venv/lib/python3.12/site-packages/pymongo/network_layer.py", line 353, in receive_data
+    chunk_length = conn.conn.recv_into(mv[bytes_read:])
+  File "/__w/prana_test_automation/prana_test_automation/.venv/lib/python3.12/site-packages/pymongo/network_layer.py", line 469, in recv_into
+    return self.conn.recv_into(buffer)
+  File "/usr/lib/python3.12/ssl.py", line 1252, in recv_into
+    return self.read(nbytes, buffer)
+  File "/usr/lib/python3.12/ssl.py", line 1104, in read
+    return self._sslobj.read(len, buffer)
