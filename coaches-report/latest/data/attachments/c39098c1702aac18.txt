@@ -1,6 +1,0 @@
-Update completed! Matched: 1, Modified: 1
-Document to delete: {'_id': ObjectId('6b1f7f79e498a94ce13a4de1'), 'index': 0, 'status': 'published', 'delivery_type': 'standard', 'course_identifier': None, 'title': 'test1797226361', 'description': 'test', 'enable_force_open_content': True, 'system_course': False, 'poster_data': None, 'requires_enrollment': None, 'visible_for_enrollment': None, 'partner_id': ObjectId('68de6764a190d60001ebf1eb'), 'modifier_id': '68de69c2a190d60001ebf203', 'updated_at': datetime.datetime(2026, 12, 14, 5, 32, 48, 767000), 'created_at': datetime.datetime(2026, 12, 14, 5, 32, 41, 150000), 'version': 2}
-Deleted 1 documents from 'courses' collection.
-Deleted 4 documents from 'course_documents' collection.
-6b20b74e7c362e17f7d7da77   ccourseIdddddd
-https://admin-develop.habitnu.com/api/coaches/v1/admin/courses/6b20b74e7c362e17f7d7da77/chapters/6b20b74eb03d9de0375b19b8/add_documents
