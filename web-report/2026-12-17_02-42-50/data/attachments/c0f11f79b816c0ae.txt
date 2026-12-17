@@ -1,0 +1,2 @@
+{'_id': ObjectId('6b230141aa29d42f92252652'), 'subject': 'QA Test Post', 'description': 'This is a test post content for QA validation.', 'cohort_id': ObjectId('6628a1007a7765000169da70'), 'user_id': '6858fa64cf7df200018ff5f2', 'updated_at': datetime.datetime(2026, 12, 16, 21, 23, 13, 954000), 'created_at': datetime.datetime(2026, 12, 16, 21, 23, 13, 954000)}
+Deleted documents count: 1
