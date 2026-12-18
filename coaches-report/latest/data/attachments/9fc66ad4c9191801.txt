@@ -1,0 +1,1 @@
+{'interaction_on': '2026-12-18T05:11:13.860Z', 'interaction_type': '1', 'duration': 123, 'description': 'eddd', 'user_id': '68b08cd2ddc18d0001584cd5', 'cohort_name': 'automationNEWDSME_Tracking', 'class_planner_list_id': '6b24c060c80f4d8ba2ed8638'} <-- Request Payload
