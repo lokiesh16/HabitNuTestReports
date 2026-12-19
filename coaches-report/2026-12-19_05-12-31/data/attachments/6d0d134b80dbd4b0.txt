@@ -1,0 +1,5 @@
+Content titles - First: automation doc4444, Second: Participant-Module-5_Track_Your_Food
+Modified payload for week 2 chapter:
+{'documents': [{'id': '6b260fd005367f6a1b260d6b', 'day': 1, 'force_open_content': False}, {'id': '657fe58c76061e000112d07e', 'day': 1, 'force_open_content': False}]}
+Adding content to week 2 chapter
+/api/coaches/v1/admin/courses/6b260fce05367f6a1b260d6a/chapters/6b260fef887f36c78a8c11c3/add_documents
