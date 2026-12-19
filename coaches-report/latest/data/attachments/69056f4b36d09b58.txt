@@ -1,5 +1,0 @@
-self.__class__.course_id  6b24c198c80f4d8ba2ed868a
-Modified payload for week 2 chapter:
-{'documents': [{'id': '6b24c199c80f4d8ba2ed868c', 'day': 1, 'force_open_content': False}, {'id': '657fe58c76061e000112d07e', 'day': 1, 'force_open_content': False}]}
-Adding content to week 2 chapter
-/api/coaches/v1/admin/courses/6b24c198c80f4d8ba2ed868a/chapters/6b24c1b95bca53729d92b0a8/add_documents
