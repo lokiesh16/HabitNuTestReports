@@ -1,0 +1,5 @@
+Error occurred while disenrolling/enrolling user: Request failed with status 403: {"error":"You are not authorized to perform this action."}
+['summaryTable', 0.0, 'active', 'summaryTable']
+['test_Classfinder', 0.0, 'active', 'test_Classfinder']
+['Lin_DSME', 0.0, 'active', 'Lin_DSME']
+['cohort_testabc1_edited', 0.0, 'active', 'cohort_testabc1_edited']
