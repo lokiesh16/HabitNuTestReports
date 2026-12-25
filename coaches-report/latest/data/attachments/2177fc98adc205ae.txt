@@ -1,0 +1,3 @@
+
+[fitbit_sync_auto] last_engaged_at BEFORE activity: 2026-12-25T18:00:54+00:00
+[fitbit_sync_auto] last_engaged_at AFTER activity:  2026-12-25T18:00:54+00:00
