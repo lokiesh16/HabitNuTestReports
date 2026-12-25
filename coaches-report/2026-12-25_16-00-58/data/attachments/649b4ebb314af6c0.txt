@@ -1,0 +1,2 @@
+weight percent values A 17.55
+weight percent values B 17.55
