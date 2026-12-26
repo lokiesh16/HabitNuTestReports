@@ -1,0 +1,5 @@
+auth_token: LOKAESH yKxSdKlMuW9dcdkseQc09Yp5AX5NmzQ6gTtBsq-zLB8k5BzwV6617HoDsZWT3ulnfvGSLnOQnV74DPGCUPHGuQhr7C0f4aODlgCBheTY5x8D_LWd5FbmyMR1zNkzppmkpXL5AIJfikto7qnkTQ2GaSwiVYfReQbGSa2nBT4-v8s
+Found 1 rules for user lokesh+UR3@habitnu.com
+Rule 6b2f2b13e5201a6ae19ca363 deleted successfully.
+Successfully deleted 1 out of 1 rules.
+No rules found for user: lokesh+UR3@habitnu.com
