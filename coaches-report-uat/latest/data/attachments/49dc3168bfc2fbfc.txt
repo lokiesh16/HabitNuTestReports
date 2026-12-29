@@ -1,1 +1,0 @@
-Exception occurred in updateCohortDppDate: Admin login page did not contain an authenticity_token
