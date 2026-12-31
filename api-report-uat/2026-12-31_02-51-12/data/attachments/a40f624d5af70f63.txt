@@ -1,0 +1,5 @@
+Found customer cus_Vu0zN0bIOE5Ig9 with email lokesh+habit3@habitnu.com, deleting...
+Deleted customer: cus_Vu0zN0bIOE5Ig9 - Deleted: True
+Nothing to delete! so you can proceed with other tests Subscription not found in MongoDB
+assert None is not None
+User inputting DPP date: 01/07/2026 09:00 AM
